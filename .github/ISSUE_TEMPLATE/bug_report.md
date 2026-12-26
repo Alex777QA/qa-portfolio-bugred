@@ -7,7 +7,9 @@ assignees: ''
 ---
 
 **Серьёзность (Severity):** 
+
 **Приоритет (Priority):** 
+
 **Окружение:** Windows 10/11, Google Chrome, стенд `https://shop.bugred.ru/`
 
 ### Шаги воспроизведения
@@ -19,5 +21,8 @@ assignees: ''
 
 
 ### Ожидаемый результат
+
+
+
 
 
